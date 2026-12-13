@@ -1,6 +1,14 @@
 CP root /
 CP usr /
 
-PKG bastille doas neovim
+PKG bastille doas fish htop neovim tree
+
+CMD rm /etc/ssh/ssh_host_*
+SYSRC sshd_dsa_enable="NO"
+SYSRC sshd_ecdsa_enable="NO"
+SYSRC sshd_ed25519_enable="YES"
+SYSRC sshd_rsa_enable="YES"
+SERVICE sshd keygen
+SERVICE sshd restart
 
 CMD bastille setup
