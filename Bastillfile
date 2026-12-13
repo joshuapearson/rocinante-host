@@ -1,0 +1,3 @@
+PKG bastille doas neovim
+
+CMD bastille setup
