@@ -1,5 +1,6 @@
 CP root /
 CP usr /
+CP etc /
 
 PKG bastille doas fish htop neovim tree
 
@@ -12,3 +13,4 @@ SERVICE sshd keygen
 SERVICE sshd restart
 
 CMD bastille setup
+CMD service sshd restart
