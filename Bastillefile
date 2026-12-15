@@ -1,6 +1,6 @@
 CP root /
 CP usr /
-CP etc /
+#CP etc /
 
 PKG bastille doas fish htop neovim tree
 
@@ -9,6 +9,7 @@ SYSRC sshd_dsa_enable="NO"
 SYSRC sshd_ecdsa_enable="NO"
 SYSRC sshd_ed25519_enable="YES"
 SYSRC sshd_rsa_enable="YES"
+SYSRC sshd_mldsa44_ed25519_enable="YES"
 SERVICE sshd keygen
 SERVICE sshd restart
 
